@@ -6,7 +6,9 @@
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
 
-Graduation project for the Data Analysis track of the Digital Egypt Pioneers Initiative (DEPI).
+![UK Train Rides project overview](docs/project_infographic.png)
+
+Graduation project for the Professional Data Analysis track of the Digital Egypt Pioneers Initiative (DEPI).
 
 We analyze four months of UK railway ticket data (January to April 2024) as if we were the analytics team of a train company. The goal is to understand sales, passenger demand, train performance, and refund requests, and to turn that into clear recommendations.
 
@@ -213,6 +215,7 @@ UK-Train-Rides/
 │       └── 04_refunds_background.png
 └── docs/
     ├── UK_Train_Rides_Schema.docx           # database schema
+    ├── project_infographic.png              # one-slide project summary
     ├── data_model.png                       # Power BI model view
     ├── screenshots/                         # the report pages
     │   ├── 00_home.png
